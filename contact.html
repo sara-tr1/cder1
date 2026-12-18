@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Zone | قسيمة الشراء</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a class="brand" href="index.html">
+        <span class="mark">GZ</span>
+        <span>GAME<span class="blue">ZONE</span></span>
+    </a>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">الأجهزة والمتجر</a>
+        <a class="active" href="contact.html">الشراء والتواصل</a>
+    </nav>
+</header>
+
+<main>
+<section class="page-intro">
+    <p class="eyebrow">CHECKOUT</p>
+    <h1>قسيمة الشراء التجريبية</h1>
+    <p>حدد جهازك والكمية لإنشاء قسيمة شراء تعليمية.</p>
+</section>
+
+<section class="section checkout">
+<form id="orderForm" class="panel">
+    <h2>تفاصيل الطلب</h2>
+
+    <label for="product">المنتج</label>
+    <select id="product" required>
+        <option value="ps5">PlayStation 5 Slim</option>
+        <option value="ps4">PlayStation 4 Slim</option>
+        <option value="pro">PlayStation 5 Pro</option>
+        <option value="controller">DualSense Controller</option>
+    </select>
+
+    <label for="quantity">الكمية</label>
+    <input id="quantity" type="number" min="1" max="10" value="1" required>
+
+    <label for="customer">الاسم الافتراضي</label>
+    <input id="customer" value="عميل تجريبي" required>
+
+    <label for="method">طريقة الاستلام</label>
+    <select id="method">
+        <option>الاستلام من المحل</option>
+        <option>التوصيل التجريبي</option>
+    </select>
+
+    <button class="btn" type="submit">إنشاء قسيمة شراء</button>
+</form>
+
+<div class="panel summary">
+    
+    <h2>ملخص الطلب</h2>
+    <img id="preview" src="ps5.webp " alt="صورة الجهاز">
+   
+
+    <div class="bill-line">
+        <span>سعر الوحدة</span>
+        <strong id="unitPrice">750,000 د.ع</strong>
+    </div>
+    <div class="bill-line total">
+        <span>المجموع</span>
+        <strong id="total">750,000 د.ع</strong>
+    </div>
+    <div id="receipt" role="status" hidden></div>
+</div>
+</section>
+
+<section class="section panel">
+    <h2>التواصل مع المحل</h2>
+    <p>مركز ماريو للألعاب - الحلة، شارع الجمعية.</p>
+    <p>07829860363</p>
+</section>
+</main>
+
+<footer>GAME ZONE | مشروع جامعي غير رسمي</footer>
+</body>
+</html>
